@@ -1,0 +1,101 @@
+.scroll-top {
+  opacity: 0;
+  transition: .5s;
+}
+
+.scroll-top.show {
+  opacity: 1;
+}
+
+.toggle {
+  transition: 1s;
+}
+
+.toggle.active {
+  transform: rotate(360deg);
+}
+
+.add {
+  color: var(--bg);
+  background: var(--green);
+  transition: .5s;
+}
+
+.delete {
+  color: var(--red);
+  background: var(--sub);
+  transition: .5s;
+}
+
+.check {
+  color: var(--grey);
+  background: var(--sub);
+  transition: .5s;
+}
+
+.trash {
+  color: var(--red);
+  background: var(--bg);
+  transition: .5s;
+}
+
+.group-form form {
+  max-height: 0;
+  padding: 0;
+  overflow: hidden;
+  transition: .5s;
+}
+
+.group-form form.open {
+  max-height: max-content;
+  padding: 24px 0;
+}
+
+.todos {
+  max-height: 0;
+  padding: 0;
+  overflow: hidden;
+  transition: .5s;
+}
+
+.todos.open {
+  max-height: max-content;
+  padding: 24px;
+}
+
+.todos li label {
+  transition: .5s;
+}
+
+.todos li.completed label {
+  text-decoration: line-through;
+}
+
+.todos li.completed .check {
+  color: var(--green);
+}
+
+
+@media screen and (min-width: 1000px) {
+  .add:hover {
+    transform: scale(1.1);
+  }
+
+  .check:hover {
+    color: var(--green);
+    background: var(--text);
+  }
+
+  .delete:hover {
+    background: var(--text);
+  }
+
+  .trash {
+    color: var(--text);
+  }
+
+  .trash:hover {
+    color: var(--red);
+    transform: scale(1.1);
+  }
+}
